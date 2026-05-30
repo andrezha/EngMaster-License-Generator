@@ -1,0 +1,49 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller build output
+build/
+dist/
+*.manifest
+*.toc
+*.pyz
+
+# Installer/package artifacts
+*.exe
+*.msi
+*.zip
+*.7z
+
+# Logs and local runtime files
+*.log
+*.tmp
+*.temp
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test/coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment files
+.env
+.env.*
+
+# Private activation-code generator key
+license_generator.py
