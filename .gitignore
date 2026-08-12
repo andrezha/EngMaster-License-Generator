@@ -12,6 +12,8 @@ ENV/
 # PyInstaller build output
 build/
 dist/
+build_platform/
+dist_platform/
 *.manifest
 *.toc
 *.pyz
@@ -47,3 +49,5 @@ htmlcov/
 
 # Private activation-code generator key
 license_generator.py
+private.pem
+*.pem
